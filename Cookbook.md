@@ -36,7 +36,7 @@ The vendor provided [dbd2asc](https://github.com/kerfoot/slocum-utils/tree/maste
 
 The [sensor list](https://github.com/kerfoot/slocum-utils/blob/master/doco/dbd_file_format.txt#L241) must be either present in the file or stored shore-side.  Including this sensor list in the header of every file sent to shore can significantly increase the transmission time.  As such, it is often sent only on the first segment where it can be transmitted once and stored locally.  
 
-The location of this file must be specified when using [dbd2asc](https://github.com/kerfoot/slocum-utils/tree/master/dbd/linux-bin) or the file conversion will fail.  See [#convertdbdssh-configuration] for information on how to specify this location via the user's environment or a command line option.
+The location of this file must be specified when using [dbd2asc](https://github.com/kerfoot/slocum-utils/tree/master/dbd/linux-bin) or the file conversion will fail.  See the [configuration](#convertdbdssh-configuration) for information on how to specify this location via the user's environment or a command line option.
 
 ### convertDbds.sh Configuration
 
