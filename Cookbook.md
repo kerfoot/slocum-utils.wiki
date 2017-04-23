@@ -15,7 +15,7 @@ Example usage of the various utilities contained in this repo.
 
 ## convertDbds.sh
 
-Usage and associated options:
+Usage and options:
 
     > convertDbds.sh -h
 
