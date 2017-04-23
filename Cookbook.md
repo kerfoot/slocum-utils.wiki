@@ -27,7 +27,9 @@ This package also contains [the most recent version of the vendor supplied docum
  
 ### convertDbds.sh cac Files
 
-The vendor provided [dbd2asc](https://github.com/kerfoot/slocum-utils/tree/master/dbd/linux-bin) executable converts the native binary encoded *.[demnst]bd files to ascii using the sensor list unique to the file's sampling configuration.  This configuration is specified by the operator using one of the following configuration files, present on the glider:
+The vendor provided [dbd2asc](https://github.com/kerfoot/slocum-utils/tree/master/dbd/linux-bin) executables convert the native binary encoded *.[demnst]bd files to ascii using the sensor list unique to the file's sampling configuration.  The executables use the *nix concept of executing a command and piping the output into the next executable.  Details and specific examples of this process can be found in the [Slocum Glider Data File Primer](https://github.com/kerfoot/spt/wiki/Slocum-Glider-Data-File-Primer#processing).  
+
+Native Slocum glider data file contetns are specified by the operator using one of the following configuration files, present on the glider:
 
 + dbdlist.dat
 + ebdlist.dat
