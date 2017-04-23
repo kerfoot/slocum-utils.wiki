@@ -22,6 +22,8 @@ Usage and options:
 ### convertDbds.sh Background
 
 I strongly recommending reading the [Slocum Glider Data File Primer](https://github.com/kerfoot/spt/wiki/Slocum-Glider-Data-File-Primer#background) for an in-depth discussion of command line processing of native glider binary data files.  [convertDbds.sh](https://github.com/kerfoot/slocum-utils/blob/master/dbd/convertDbds.sh) is a shell script wrapper around the vendor provided tools that simplifies the process of converting, merging and filtering the binary data files.
+
+This package also contains [the most recent version of the vendor supplied documentation on the dbd file format and processing utilities](https://github.com/kerfoot/slocum-utils/blob/master/doco/dbd_file_format.txt).
  
 ### convertDbds.sh cac Files
 
