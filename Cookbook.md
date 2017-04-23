@@ -3,14 +3,14 @@
 Example usage of the various utilities contained in this repo.
 
 # Contents
-+ [convertdbds.sh](#convertdbdssh)
-    + [background](#convertdbdssh-background)
-    + [sensor list cac files](#convertdbdssh-cac-files)
-    + [configuration](#convertdbdssh-configuration)
-    + [default usage](#convertdbdssh-default-usage)
-    + [specify alternate output file extension](#convertdbdssh-alternate-extension)
-    + [filter sensors](#convertdbdssh-filter-sensors) 
-+ [sortdbds.sh](#sortdbdssh)
++ [convertDbds.sh](#convertdbdssh)
+    + [Background](#convertdbdssh-background)
+    + [Sensor List .cac Files](#convertdbdssh-cac-files)
+    + [Configuration](#convertdbdssh-configuration)
+    + [Default Usage](#convertdbdssh-default-usage)
+    + [Specify Alternate Output File Extension](#convertdbdssh-alternate-extension)
+    + [Filter Sensors](#convertdbdssh-filter-sensors) 
++ [sortDbds.sh](#sortdbdssh)
 + [cac2lower.sh](#cac2lowersh)
 
 ## convertDbds.sh
