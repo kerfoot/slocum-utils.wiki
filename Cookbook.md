@@ -38,7 +38,7 @@ Native Slocum glider data file contents are specified by the operator using one 
 + sbdlist.dat
 + tbdlist.dat
 
-The [sensor list](https://github.com/kerfoot/slocum-utils/blob/master/doco/dbd_file_format.txt#L241) must be either present in the file or stored shore-side.  Including this sensor list in the header of every file sent to shore can significantly increase the transmission time.  As such, it is often sent only on the first segment where it can be transmitted once and stored locally.  
+The [sensor list](https://github.com/kerfoot/slocum-utils/blob/master/doco/dbd_file_format.txt#L241) must be either present in the file or stored shore-side.  Including this sensor list in the header of every file sent to shore can significantly increase the transmission time.  As such, it is often sent only on the first segment where it can be transmitted once and stored locally.  Once this file exists, subsequent flight and science binary files containing the same sensors may be decoded using the existing sensor list cac file.
 
 The location of this file must be specified when using [dbd2asc](https://github.com/kerfoot/slocum-utils/tree/master/dbd/linux-bin) or the file conversion will fail.  See the [configuration](#convertdbdssh-configuration) for information on how to specify this location via the user's environment or a command line option.
 
@@ -46,7 +46,7 @@ The location of this file must be specified when using [dbd2asc](https://github.
 
 2 environment variables are optionally used by [convertDbds.sh](https://github.com/kerfoot/slocum-utils/blob/master/dbd/convertDbds.sh):
 
-+ <b>DBD_CACHE_DIR</b>: The location of the sensor list cache files (.cac extension) used by [dbd2asc.sh](https://github.com/kerfoot/slocum-utils/tree/master/dbd/linux-bin) to convert binary *.[demnst]bd files to ascii tables.
++ <b>DBD_CACHE_DIR</b>: The location of the sensor list cache files (.cac extension) used by [dbd2asc.sh](https://github.com/kerfoot/slocum-utils/tree/master/dbd/linux-bin) to convert binary *.[demnst]bd files to ascii tables.  Once a particular sensor list .cac file is present on the shoreside computer, subsequent binary flight and science data files may be decoded using the exiting .cac file.  Each sensor list .cac file is uniquely identified by an 8-digit hexadecimal number.  The recommended practice is to create a directory to which all sensor list .cac files will be written and/or searched for and to set the location in <b>DBD_CACHE_DIR</b> environment variable.  This will result in an archive of all sensor list .cac files for future binary to ascii flight and science data file conversions.
 + <b>TWRC_EXE_DIR</b>: The location of the vendor provided executables used to convert, merge, filter and write ascii table files.  If not specified, the versions included in this package are used.  The versions included in this package are stable and it is recommended that they be used (i.e.: do not set this environment variable unless there is good reason to do so).
 
 [convertDbds.sh](https://github.com/kerfoot/slocum-utils/blob/master/dbd/convertDbds.sh) provides 2 options that may be used to specify these locations on the command line:
