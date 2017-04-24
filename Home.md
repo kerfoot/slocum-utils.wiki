@@ -6,7 +6,7 @@ Repository of miscellaneous utilities for managing and processing Slocum glider 
 
 An in-depth discussion of the Slocum glider native file format and conversion process can be found [here](https://github.com/kerfoot/spt/wiki/Slocum-Glider-Data-File-Primer).
 
-See the [Cookbook](https://github.com/kerfoot/slocum-utils/wiki/Cookbook) for working examples.
+See the [Cookbook](https://github.com/kerfoot/slocum-utils/wiki/Cookbook) for working examples or the [Cheatsheet](https://github.com/kerfoot/slocum-utils/wiki/convertDbds.sh-Cheatsheet) to get started quickly.
 
 ## Contents
 
