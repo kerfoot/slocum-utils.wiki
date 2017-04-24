@@ -7,7 +7,7 @@ No frills usage examples of convertDbds.sh
 + [Default Usage](#default-usage)
 + [Specify Alternate Output File Extension](#specify-alternate-output-file-extension)
 + [Filter Sensors in Output Files](#filter-sensors)
-+ [Specify Sensor List .cac Directory Location](#specify-sensor-list-cac-location)
++ [Specify Sensor List .cac Directory Location](#specify-sensor-list-cac-directory-location)
 
 ## Assumptions
 
